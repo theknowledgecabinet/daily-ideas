@@ -6,7 +6,7 @@
   <atom:link href="https://theknowledgecabinet.github.io/daily-ideas/feed.xml" rel="self" type="application/rss+xml"/>
   <description>One good idea a day, to read or to listen to.</description>
   <language>en-gb</language>
-  <lastBuildDate>Sat, 28 Nov 2026 08:50:22 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 29 Nov 2026 08:46:45 +0000</lastBuildDate>
   <image><url>https://theknowledgecabinet.github.io/daily-ideas/assets/podcast-cover.jpg</url><title>Daily Idea</title><link>https://theknowledgecabinet.github.io/daily-ideas/</link></image>
   <itunes:image href="https://theknowledgecabinet.github.io/daily-ideas/assets/podcast-cover.jpg"/>
   <itunes:author>Daily Idea</itunes:author>
@@ -14,6 +14,17 @@
   <itunes:category text="Education"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <title>Learn the theme, not the mistake</title>
+    <link>https://theknowledgecabinet.github.io/daily-ideas/creativity-learning/2026-11-29-learn-the-theme-not-the-mistake/</link>
+    <guid isPermaLink="false">daily-idea-42</guid>
+    <pubDate>Sun, 29 Nov 2026 08:46:45 +0000</pubDate>
+    <description>&lt;p&gt;Most learning advice treats each error as a separate bug to patch. This one points to the pattern behind the errors, and that pattern shows up everywhere at once.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;When you keep making the same mistake, find the theme underneath it instead of drilling the specific error.&lt;/li&gt;&lt;li&gt;Address a weakness through the lens of your strength, in a context where it is less practiced.&lt;/li&gt;&lt;li&gt;Almost every technical failure has a psychological side; study the two together.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Try this today: Pick one recurring small failure from this week and name what was technically wrong, what theme it belongs to, and what you were feeling in the moment. Five minutes.&lt;/p&gt;&lt;p&gt;Original: &lt;a href=&quot;https://www.hubermanlab.com/episode/josh-waitzkin-the-art-of-learning-living-life&quot;&gt;The Huberman Lab (podcast interview)&lt;/a&gt; · &lt;a href=&quot;https://theknowledgecabinet.github.io/daily-ideas/creativity-learning/2026-11-29-learn-the-theme-not-the-mistake/&quot;&gt;Read it on the site&lt;/a&gt;&lt;/p&gt;</description>
+    <enclosure url="https://theknowledgecabinet.github.io/daily-ideas/assets/ideas/2026-11-29-learn-the-theme-not-the-mistake/audio.mp3" length="883388" type="audio/mpeg"/>
+    <itunes:duration>147</itunes:duration>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>The if-then plan that closes the gap between intent and action</title>
     <link>https://theknowledgecabinet.github.io/daily-ideas/habits-growth/2026-11-28-the-if-then-plan-that-closes-the-gap-between-intent-and/</link>

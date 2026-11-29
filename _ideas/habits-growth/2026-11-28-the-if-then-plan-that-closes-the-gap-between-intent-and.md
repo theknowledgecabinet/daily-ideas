@@ -50,6 +50,9 @@ image:
 prev:
   url: /history-culture/2026-11-27-the-centre-of-the-world-moves/
   title: The centre of the world moves
+next:
+  url: /creativity-learning/2026-11-29-learn-the-theme-not-the-mistake/
+  title: Learn the theme, not the mistake
 ---
 {% raw %}
 Most of us do not fail because we are lazy. We fail because we planned the wrong thing. When you tell yourself you want to exercise more, you have set a destination. But between that goal and actually lacing up your trainers on a tired Tuesday evening sits a gap, and inside that gap the decision has to be made in the moment, and in the moment we usually do not make it.
