@@ -6,7 +6,7 @@
   <atom:link href="https://theknowledgecabinet.github.io/daily-ideas/feed.xml" rel="self" type="application/rss+xml"/>
   <description>One good idea a day, to read or to listen to.</description>
   <language>en-gb</language>
-  <lastBuildDate>Sun, 29 Nov 2026 08:46:45 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 08:18:26 +0000</lastBuildDate>
   <image><url>https://theknowledgecabinet.github.io/daily-ideas/assets/podcast-cover.jpg</url><title>Daily Idea</title><link>https://theknowledgecabinet.github.io/daily-ideas/</link></image>
   <itunes:image href="https://theknowledgecabinet.github.io/daily-ideas/assets/podcast-cover.jpg"/>
   <itunes:author>Daily Idea</itunes:author>
@@ -14,6 +14,17 @@
   <itunes:category text="Education"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <title>Grief is more than bereavement</title>
+    <link>https://theknowledgecabinet.github.io/daily-ideas/psychology/2026-11-30-grief-is-more-than-bereavement/</link>
+    <guid isPermaLink="false">daily-idea-43</guid>
+    <pubDate>Mon, 30 Nov 2026 08:18:26 +0000</pubDate>
+    <description>&lt;p&gt;Most of what we lose never gets a funeral, so recognising a loss as grief can be the first step to letting it be processed.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Grief begins where your identity is disrupted, not only when someone dies. Losing a version of a future you had built can count as real mourning.&lt;/li&gt;&lt;li&gt;Many losses are ambiguous or disenfranchised: real but with no funeral, no script and no social recognition, which makes them hard to name.&lt;/li&gt;&lt;li&gt;Naming a loss and letting someone hold it with you is what lets it get processed. Unnamed grief tends to go underground and resurface later.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Try this today: Think of one loss you have never properly named. Write two or three short sentences about what specifically was lost, and, if you can, say one of them out loud to someone you trust.&lt;/p&gt;&lt;p&gt;Original: &lt;a href=&quot;https://aeon.co/essays/we-need-a-language-to-name-the-grief-that-comes-without-death&quot;&gt;Aeon&lt;/a&gt; · &lt;a href=&quot;https://theknowledgecabinet.github.io/daily-ideas/psychology/2026-11-30-grief-is-more-than-bereavement/&quot;&gt;Read it on the site&lt;/a&gt;&lt;/p&gt;</description>
+    <enclosure url="https://theknowledgecabinet.github.io/daily-ideas/assets/ideas/2026-11-30-grief-is-more-than-bereavement/audio.mp3" length="1154828" type="audio/mpeg"/>
+    <itunes:duration>192</itunes:duration>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>Learn the theme, not the mistake</title>
     <link>https://theknowledgecabinet.github.io/daily-ideas/creativity-learning/2026-11-29-learn-the-theme-not-the-mistake/</link>

@@ -52,6 +52,9 @@ image:
 prev:
   url: /habits-growth/2026-11-28-the-if-then-plan-that-closes-the-gap-between-intent-and/
   title: The if-then plan that closes the gap between intent and action
+next:
+  url: /psychology/2026-11-30-grief-is-more-than-bereavement/
+  title: Grief is more than bereavement
 ---
 {% raw %}
 Josh Waitzkin picked up chess at six, playing the hustlers in New York's Washington Square Park, and was the top-rated player in the United States his whole childhood. He became a prodigy, then the subject of a film, then, in his own words, the target of every adult who wanted to find his weaknesses and use them. The pressure nearly broke him. What kept him going was a principle his Russian coach Yuri Razuvaev gave him, one Waitzkin calls the most important lesson of his competitive life.
