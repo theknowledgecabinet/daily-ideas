@@ -6,7 +6,7 @@
   <atom:link href="https://theknowledgecabinet.github.io/daily-ideas/feed.xml" rel="self" type="application/rss+xml"/>
   <description>One good idea a day, to read or to listen to.</description>
   <language>en-gb</language>
-  <lastBuildDate>Mon, 30 Nov 2026 08:18:26 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 01 Dec 2026 08:14:44 +0000</lastBuildDate>
   <image><url>https://theknowledgecabinet.github.io/daily-ideas/assets/podcast-cover.jpg</url><title>Daily Idea</title><link>https://theknowledgecabinet.github.io/daily-ideas/</link></image>
   <itunes:image href="https://theknowledgecabinet.github.io/daily-ideas/assets/podcast-cover.jpg"/>
   <itunes:author>Daily Idea</itunes:author>
@@ -14,6 +14,17 @@
   <itunes:category text="Education"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <title>The world you never see</title>
+    <link>https://theknowledgecabinet.github.io/daily-ideas/science/2026-12-01-the-world-you-never-see/</link>
+    <guid isPermaLink="false">daily-idea-44</guid>
+    <pubDate>Tue, 01 Dec 2026 08:14:44 +0000</pubDate>
+    <description>&lt;p&gt;Realising that each animal lives in a different sensory world makes familiar places strange again, and explains why our light and noise do so much real damage.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Your senses are not a window onto all of reality, only one sliver of it. Most of what is happening around you, in the air, in the light spectrum and in magnetic fields, is simply unavailable to you.&lt;/li&gt;&lt;li&gt;Perception does not have to look like a film in your head. Some animal brains act on sensor signals without ever building a visual scene, and still get dinner.&lt;/li&gt;&lt;li&gt;Light and noise pollution are not aesthetic complaints. They are new, overwhelming information pushed into sensory worlds that evolved around darkness and silence.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Try this today: On your next walk, pick one creature likely to be around (a dog, a songbird, a bat) and imagine the same walk from its sensory point of view for a few minutes. What is it picking up that you are not?&lt;/p&gt;&lt;p&gt;Original: &lt;a href=&quot;https://www.ted.com/podcasts/ed-yong-animal-senses-reveal-the-world-around-us-transcript&quot;&gt;TED&lt;/a&gt; · &lt;a href=&quot;https://theknowledgecabinet.github.io/daily-ideas/science/2026-12-01-the-world-you-never-see/&quot;&gt;Read it on the site&lt;/a&gt;&lt;/p&gt;</description>
+    <enclosure url="https://theknowledgecabinet.github.io/daily-ideas/assets/ideas/2026-12-01-the-world-you-never-see/audio.mp3" length="1142012" type="audio/mpeg"/>
+    <itunes:duration>190</itunes:duration>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>Grief is more than bereavement</title>
     <link>https://theknowledgecabinet.github.io/daily-ideas/psychology/2026-11-30-grief-is-more-than-bereavement/</link>

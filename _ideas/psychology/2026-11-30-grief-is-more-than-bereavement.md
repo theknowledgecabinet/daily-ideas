@@ -50,6 +50,9 @@ image:
 prev:
   url: /creativity-learning/2026-11-29-learn-the-theme-not-the-mistake/
   title: Learn the theme, not the mistake
+next:
+  url: /science/2026-12-01-the-world-you-never-see/
+  title: The world you never see
 ---
 {% raw %}
 Most of us treat grief as something that starts when someone dies. A death comes with a funeral, flowers and a week of leave. Everything else we lose quietly gets no ceremony at all. Derek van Zoonen, a Dutch philosopher now living in Norway, argues this is backwards. He calls grief love with nowhere to go, and points out that we lose the things we care about far more often than we lose people, and that most of those losses arrive without a single ritual to mark them.
