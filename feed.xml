@@ -6,7 +6,7 @@
   <atom:link href="https://theknowledgecabinet.github.io/daily-ideas/feed.xml" rel="self" type="application/rss+xml"/>
   <description>One good idea a day, to read or to listen to.</description>
   <language>en-gb</language>
-  <lastBuildDate>Tue, 01 Dec 2026 08:14:44 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 03 Dec 2026 08:20:54 +0000</lastBuildDate>
   <image><url>https://theknowledgecabinet.github.io/daily-ideas/assets/podcast-cover.jpg</url><title>Daily Idea</title><link>https://theknowledgecabinet.github.io/daily-ideas/</link></image>
   <itunes:image href="https://theknowledgecabinet.github.io/daily-ideas/assets/podcast-cover.jpg"/>
   <itunes:author>Daily Idea</itunes:author>
@@ -14,6 +14,17 @@
   <itunes:category text="Education"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <title>Why some regrets fade and others grow</title>
+    <link>https://theknowledgecabinet.github.io/daily-ideas/philosophy/2026-12-03-why-some-regrets-fade-and-others-grow/</link>
+    <guid isPermaLink="false">daily-idea-45</guid>
+    <pubDate>Thu, 03 Dec 2026 08:20:54 +0000</pubDate>
+    <description>&lt;p&gt;Much of the regret we carry is not about the outcome but about whether we were ourselves in the moment.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The regret that fades is the one you made with the information you had. The regret that lasts is the one where you acted against your own values.&lt;/li&gt;&lt;li&gt;Authenticity works as a practical compass. When indecision freezes you, asking which choice lines up with what you actually value is a way forward.&lt;/li&gt;&lt;li&gt;Amor fati, the love of one&amp;#x27;s fate, is about accepting the past rather than erasing it, and noticing what grew out of it.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Try this today: Think of a decision you keep replaying. For five minutes, write down what you actually value, then mark whether that choice ran with or against it.&lt;/p&gt;&lt;p&gt;Original: &lt;a href=&quot;https://aeon.co/essays/why-do-some-regrets-fade-while-others-persist-and-grow&quot;&gt;Aeon&lt;/a&gt; · &lt;a href=&quot;https://theknowledgecabinet.github.io/daily-ideas/philosophy/2026-12-03-why-some-regrets-fade-and-others-grow/&quot;&gt;Read it on the site&lt;/a&gt;&lt;/p&gt;</description>
+    <enclosure url="https://theknowledgecabinet.github.io/daily-ideas/assets/ideas/2026-12-03-why-some-regrets-fade-and-others-grow/audio.mp3" length="956108" type="audio/mpeg"/>
+    <itunes:duration>159</itunes:duration>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>The world you never see</title>
     <link>https://theknowledgecabinet.github.io/daily-ideas/science/2026-12-01-the-world-you-never-see/</link>

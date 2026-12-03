@@ -52,6 +52,9 @@ image:
 prev:
   url: /psychology/2026-11-30-grief-is-more-than-bereavement/
   title: Grief is more than bereavement
+next:
+  url: /philosophy/2026-12-03-why-some-regrets-fade-and-others-grow/
+  title: Why some regrets fade and others grow
 ---
 {% raw %}
 Ed Yong's An Immense World is built around a German word: Umwelt. It roughly means environment, but biologists use it in a narrower sense. It is the sensory world a particular creature actually inhabits, everything it can see, hear, smell, taste and touch, which is a thin sliver of the fullness of reality. In the TED interview, Yong calls it the core principle of the book, and describes the idea as both humbling and expansive. It is humbling because the feeling that our senses give us a complete picture of the world is an illusion. It is expansive because even the most ordinary room holds wonders, if you can imagine being a different creature in that same space.
