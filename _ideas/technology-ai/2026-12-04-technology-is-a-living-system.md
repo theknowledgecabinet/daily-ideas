@@ -23,6 +23,11 @@ takeaways:
 caveats: This is Kelly's essayistic, techno-optimist framing, not settled science. 'Seventh kingdom of life' is an analogy, not an established classification, and the claim that technology mainly adds freedom and possibilities is a debatable argument, not a consensus.
 try_this: Pick one piece of technology in your day (an app, a smart device, an assistant) and spend ten minutes asking which values are baked into it by default, what it optimises for, and whether you would want to nudge any of it.
 why: Most of us treat our tech as something we can control with a toggle, but Kelly suggests the more useful habit is to treat it as something we are raising.
+audio:
+  url: /assets/ideas/2026-12-04-technology-is-a-living-system/audio.mp3
+  bytes: 1294076
+  seconds: 216
+  length: 4 min
 image:
   card:
     url: /assets/ideas/2026-12-04-technology-is-a-living-system/card.webp
