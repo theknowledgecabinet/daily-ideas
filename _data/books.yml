@@ -77,6 +77,12 @@
   url: /creativity-learning/2026-11-15-you-have-to-generate-a-lot-of-garbage-to-reach-greatness/
   topic: Creativity & Learning
   colour: '#b0487a'
+- book: Out of Control
+  author: Kevin Kelly
+  title: Technology is a living system
+  url: /technology-ai/2026-12-04-technology-is-a-living-system/
+  topic: Technology & AI
+  colour: '#2b6cb0'
 - book: 'Sapiens: A Brief History of Humankind'
   author: Yuval Noah Harari
   title: 'Money, nations and gods: the stories that run the world'

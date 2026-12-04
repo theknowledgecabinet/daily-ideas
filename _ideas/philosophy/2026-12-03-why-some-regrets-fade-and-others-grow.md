@@ -50,6 +50,9 @@ image:
 prev:
   url: /science/2026-12-01-the-world-you-never-see/
   title: The world you never see
+next:
+  url: /technology-ai/2026-12-04-technology-is-a-living-system/
+  title: Technology is a living system
 ---
 {% raw %}
 Tasha Kleeman is training to become an existential psychotherapist, and one idea keeps coming back to her: not all regret is the same. Some of it fades after a while. Other kinds settle in and grow, and the difference between the two, she argues, is worth understanding.
