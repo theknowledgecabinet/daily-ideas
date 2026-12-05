@@ -52,6 +52,9 @@ image:
 prev:
   url: /philosophy/2026-12-03-why-some-regrets-fade-and-others-grow/
   title: Why some regrets fade and others grow
+next:
+  url: /history-culture/2026-12-05-the-book-wasn-t-a-christian-invention/
+  title: The book wasn't a Christian invention
 ---
 {% raw %}
 Kevin Kelly, the founding executive editor of Wired, spent the 1990s writing a book called Out of Control about machines that behave like living things. Its core claim is that technology, taken as a whole rather than as individual gadgets, forms a single system he calls the technium. Think of it less as a tool we point and use than as an ecology, a web of interlocking inventions that coevolve, develop their own tendencies, and push forward with a momentum of their own.

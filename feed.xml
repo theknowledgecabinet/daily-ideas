@@ -6,7 +6,7 @@
   <atom:link href="https://theknowledgecabinet.github.io/daily-ideas/feed.xml" rel="self" type="application/rss+xml"/>
   <description>One good idea a day, to read or to listen to.</description>
   <language>en-gb</language>
-  <lastBuildDate>Fri, 04 Dec 2026 08:15:13 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 08:14:26 +0000</lastBuildDate>
   <image><url>https://theknowledgecabinet.github.io/daily-ideas/assets/podcast-cover.jpg</url><title>Daily Idea</title><link>https://theknowledgecabinet.github.io/daily-ideas/</link></image>
   <itunes:image href="https://theknowledgecabinet.github.io/daily-ideas/assets/podcast-cover.jpg"/>
   <itunes:author>Daily Idea</itunes:author>
@@ -14,6 +14,17 @@
   <itunes:category text="Education"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <title>The book wasn&#x27;t a Christian invention</title>
+    <link>https://theknowledgecabinet.github.io/daily-ideas/history-culture/2026-12-05-the-book-wasn-t-a-christian-invention/</link>
+    <guid isPermaLink="false">daily-idea-47</guid>
+    <pubDate>Sat, 05 Dec 2026 08:14:26 +0000</pubDate>
+    <description>&lt;p&gt;The book in your hands is the survivor of a format competition that quietly shaped how ideas get stored, referenced and shared.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The scroll was the default book in the Roman world; the codex had to win its place, and did so only gradually.&lt;/li&gt;&lt;li&gt;Early Christians were enthusiastic early adopters of the codex rather than its inventors; practical advantages, not doctrine, did most of the work.&lt;/li&gt;&lt;li&gt;Surviving papyrus fragments, grouped by date, trace the same S-shaped adoption curve that diffusion research found in Iowa farmers in 1943.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Try this today: Pick up a book and turn to a random page, just to feel it, then think for a minute about what that small gesture cost: in Rome the equivalent would have meant unrolling a long sheet and searching through it.&lt;/p&gt;&lt;p&gt;Original: &lt;a href=&quot;https://aeon.co/ideas/the-birth-of-the-book-on-christians-romans-and-the-codex&quot;&gt;Aeon&lt;/a&gt; · &lt;a href=&quot;https://theknowledgecabinet.github.io/daily-ideas/history-culture/2026-12-05-the-book-wasn-t-a-christian-invention/&quot;&gt;Read it on the site&lt;/a&gt;&lt;/p&gt;</description>
+    <enclosure url="https://theknowledgecabinet.github.io/daily-ideas/assets/ideas/2026-12-05-the-book-wasn-t-a-christian-invention/audio.mp3" length="1234316" type="audio/mpeg"/>
+    <itunes:duration>206</itunes:duration>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>Technology is a living system</title>
     <link>https://theknowledgecabinet.github.io/daily-ideas/technology-ai/2026-12-04-technology-is-a-living-system/</link>
