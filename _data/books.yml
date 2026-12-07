@@ -16,6 +16,12 @@
   url: /science/2026-12-01-the-world-you-never-see/
   topic: Science
   colour: '#2f7d6d'
+- book: Atomic Habits
+  author: James Clear
+  title: Habits that last are built on identity
+  url: /habits-growth/2026-12-07-habits-that-last-are-built-on-identity/
+  topic: Habits & Growth
+  colour: '#4f7f3a'
 - book: 'Flow: The Psychology of Optimal Experience'
   author: Mihaly Csikszentmihalyi
   title: The channel between boredom and anxiety

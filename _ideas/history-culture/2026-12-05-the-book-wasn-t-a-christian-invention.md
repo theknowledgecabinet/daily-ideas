@@ -50,6 +50,9 @@ image:
 prev:
   url: /technology-ai/2026-12-04-technology-is-a-living-system/
   title: Technology is a living system
+next:
+  url: /habits-growth/2026-12-07-habits-that-last-are-built-on-identity/
+  title: Habits that last are built on identity
 ---
 {% raw %}
 Every book you have ever opened has a spine, pages and a cover. We take that shape for granted, as if it has always been there. But the standard reading format in the Roman world was the scroll: a long sheet of papyrus rolled up, unrolled as you read, and rolled back again afterwards. The bound, page-turning codex took a surprisingly long time to win out, and a persistent story has grown up around it: that early Christians invented it, or at least made it fashionable.

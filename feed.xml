@@ -6,7 +6,7 @@
   <atom:link href="https://theknowledgecabinet.github.io/daily-ideas/feed.xml" rel="self" type="application/rss+xml"/>
   <description>One good idea a day, to read or to listen to.</description>
   <language>en-gb</language>
-  <lastBuildDate>Sat, 05 Dec 2026 08:14:26 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 07 Dec 2026 08:20:13 +0000</lastBuildDate>
   <image><url>https://theknowledgecabinet.github.io/daily-ideas/assets/podcast-cover.jpg</url><title>Daily Idea</title><link>https://theknowledgecabinet.github.io/daily-ideas/</link></image>
   <itunes:image href="https://theknowledgecabinet.github.io/daily-ideas/assets/podcast-cover.jpg"/>
   <itunes:author>Daily Idea</itunes:author>
@@ -14,6 +14,17 @@
   <itunes:category text="Education"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <title>Habits that last are built on identity</title>
+    <link>https://theknowledgecabinet.github.io/daily-ideas/habits-growth/2026-12-07-habits-that-last-are-built-on-identity/</link>
+    <guid isPermaLink="false">daily-idea-48</guid>
+    <pubDate>Mon, 07 Dec 2026 08:20:13 +0000</pubDate>
+    <description>&lt;p&gt;If the identity behind a habit is thin, the habit keeps collapsing; if it is built first, the results tend to follow.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Start from the person you want to be, then work backwards to the result, rather than starting with the result.&lt;/li&gt;&lt;li&gt;A new identity needs evidence, and each small believable win acts as a vote that the identity is real.&lt;/li&gt;&lt;li&gt;Motivation fades, so design your first week to change who you believe you are, not to hit a target.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Try this today: Pick one habit you keep restarting. Name the type of person who does it easily, like a reader, a walker, or someone who is always on time. Then do one small thing today that would be believable proof of that identity, such as reading a single page or taking one short walk.&lt;/p&gt;&lt;p&gt;Original: &lt;a href=&quot;https://jamesclear.com/identity-based-habits&quot;&gt;jamesclear.com&lt;/a&gt; · &lt;a href=&quot;https://theknowledgecabinet.github.io/daily-ideas/habits-growth/2026-12-07-habits-that-last-are-built-on-identity/&quot;&gt;Read it on the site&lt;/a&gt;&lt;/p&gt;</description>
+    <enclosure url="https://theknowledgecabinet.github.io/daily-ideas/assets/ideas/2026-12-07-habits-that-last-are-built-on-identity/audio.mp3" length="1084988" type="audio/mpeg"/>
+    <itunes:duration>181</itunes:duration>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>The book wasn&#x27;t a Christian invention</title>
     <link>https://theknowledgecabinet.github.io/daily-ideas/history-culture/2026-12-05-the-book-wasn-t-a-christian-invention/</link>
