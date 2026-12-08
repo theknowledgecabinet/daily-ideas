@@ -51,6 +51,9 @@ image:
 prev:
   url: /history-culture/2026-12-05-the-book-wasn-t-a-christian-invention/
   title: The book wasn't a Christian invention
+next:
+  url: /creativity-learning/2026-12-08-how-to-master-new-skills-with-deliberate-practice/
+  title: How to master new skills with 'deliberate practice'
 ---
 {% raw %}
 James Clear has a claim that runs against how most people set goals. They fix on a result, push through a few weeks of willpower, and then drift back to where they started. The usual explanation, a lack of discipline, misses the point. Your daily behaviour, he argues, is a mirror of the person you believe you are. Change the picture in that mirror, and the habits follow more easily.
