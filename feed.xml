@@ -6,7 +6,7 @@
   <atom:link href="https://theknowledgecabinet.github.io/daily-ideas/feed.xml" rel="self" type="application/rss+xml"/>
   <description>One good idea a day, to read or to listen to.</description>
   <language>en-gb</language>
-  <lastBuildDate>Tue, 08 Dec 2026 08:15:46 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 08:18:23 +0000</lastBuildDate>
   <image><url>https://theknowledgecabinet.github.io/daily-ideas/assets/podcast-cover.jpg</url><title>Daily Idea</title><link>https://theknowledgecabinet.github.io/daily-ideas/</link></image>
   <itunes:image href="https://theknowledgecabinet.github.io/daily-ideas/assets/podcast-cover.jpg"/>
   <itunes:author>Daily Idea</itunes:author>
@@ -14,6 +14,17 @@
   <itunes:category text="Education"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <title>Why we remember the peak and the end</title>
+    <link>https://theknowledgecabinet.github.io/daily-ideas/psychology/2026-12-09-why-we-remember-the-peak-and-the-end/</link>
+    <guid isPermaLink="false">daily-idea-50</guid>
+    <pubDate>Wed, 09 Dec 2026 08:18:23 +0000</pubDate>
+    <description>&lt;p&gt;How something ends is one of the few things you can control, and it does most of the work on what you remember.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The remembered version of an experience is built from two moments, the emotional peak and the ending. Total duration barely registers.&lt;/li&gt;&lt;li&gt;People chose to repeat a longer painful trial because its final 30 seconds were slightly milder. A better ending can beat more of the same.&lt;/li&gt;&lt;li&gt;Kahneman&amp;#x27;s two-selves framing means the version of an experience that shapes future choices is the one written by the remembering self, not the one lived by the experiencing self.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Try this today: Next time a disagreeable task comes up, a long call, a hard workout, tedious admin, plan the final five minutes in advance so the thing ends slightly easier than the middle. Notice what that does to how you remember it.&lt;/p&gt;&lt;p&gt;Original: &lt;a href=&quot;https://en.wikipedia.org/wiki/Peak%E2%80%93end_rule&quot;&gt;Wikipedia&lt;/a&gt; · &lt;a href=&quot;https://theknowledgecabinet.github.io/daily-ideas/psychology/2026-12-09-why-we-remember-the-peak-and-the-end/&quot;&gt;Read it on the site&lt;/a&gt;&lt;/p&gt;</description>
+    <enclosure url="https://theknowledgecabinet.github.io/daily-ideas/assets/ideas/2026-12-09-why-we-remember-the-peak-and-the-end/audio.mp3" length="1179884" type="audio/mpeg"/>
+    <itunes:duration>197</itunes:duration>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>How to master new skills with &#x27;deliberate practice&#x27;</title>
     <link>https://theknowledgecabinet.github.io/daily-ideas/creativity-learning/2026-12-08-how-to-master-new-skills-with-deliberate-practice/</link>

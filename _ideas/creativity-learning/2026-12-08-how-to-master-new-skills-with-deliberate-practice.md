@@ -49,6 +49,9 @@ image:
 prev:
   url: /habits-growth/2026-12-07-habits-that-last-are-built-on-identity/
   title: Habits that last are built on identity
+next:
+  url: /psychology/2026-12-09-why-we-remember-the-peak-and-the-end/
+  title: Why we remember the peak and the end
 ---
 {% raw %}
 Anders Ericsson, a professor at Florida State University, has spent three decades studying how musicians, surgeons and athletes get to the top of their fields, and his central claim is uncomfortable: the number of hours you put in barely matters. Jogging the same route for years will never make you a world class runner. What matters is how you practise, and most of us practise badly.
