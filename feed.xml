@@ -6,7 +6,7 @@
   <atom:link href="https://theknowledgecabinet.github.io/daily-ideas/feed.xml" rel="self" type="application/rss+xml"/>
   <description>One good idea a day, to read or to listen to.</description>
   <language>en-gb</language>
-  <lastBuildDate>Wed, 09 Dec 2026 08:18:23 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 08:17:23 +0000</lastBuildDate>
   <image><url>https://theknowledgecabinet.github.io/daily-ideas/assets/podcast-cover.jpg</url><title>Daily Idea</title><link>https://theknowledgecabinet.github.io/daily-ideas/</link></image>
   <itunes:image href="https://theknowledgecabinet.github.io/daily-ideas/assets/podcast-cover.jpg"/>
   <itunes:author>Daily Idea</itunes:author>
@@ -14,6 +14,17 @@
   <itunes:category text="Education"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <title>Particle Physicists Detect &#x27;Magic&#x27; at the Large Hadron Collider</title>
+    <link>https://theknowledgecabinet.github.io/daily-ideas/science/2026-12-10-particle-physicists-detect-magic-at-the-large-hadron/</link>
+    <guid isPermaLink="false">daily-idea-51</guid>
+    <pubDate>Thu, 10 Dec 2026 08:17:23 +0000</pubDate>
+    <description>&lt;p&gt;The most interesting discoveries often come from a tool answering a question you did not plan to ask. This measurement is one of those.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Top quarks decay before they can bind into bigger particles, so the debris carries a clean record of their spin. That is what makes the LHC a good place to watch entanglement directly.&lt;/li&gt;&lt;li&gt;In quantum computing, &amp;#x27;magic&amp;#x27; is a specific kind of entangled state that resists simulation on a normal computer. What gives it that power is contextuality, the idea that a measurement&amp;#x27;s outcome shifts with what else you measure.&lt;/li&gt;&lt;li&gt;The careful work of hunting for magic surfaced toponium, a particle predicted in 1990 that physicists did not expect the LHC to ever catch. The methods are the real discovery.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Try this today: Think of one tool you own that was built for a job it was not made for. Give it ten minutes on that new problem and note what it shows you.&lt;/p&gt;&lt;p&gt;Original: &lt;a href=&quot;https://www.quantamagazine.org/particle-physicists-detect-magic-at-the-large-hadron-collider-20251125/&quot;&gt;Quanta Magazine&lt;/a&gt; · &lt;a href=&quot;https://theknowledgecabinet.github.io/daily-ideas/science/2026-12-10-particle-physicists-detect-magic-at-the-large-hadron/&quot;&gt;Read it on the site&lt;/a&gt;&lt;/p&gt;</description>
+    <enclosure url="https://theknowledgecabinet.github.io/daily-ideas/assets/ideas/2026-12-10-particle-physicists-detect-magic-at-the-large-hadron/audio.mp3" length="1121276" type="audio/mpeg"/>
+    <itunes:duration>187</itunes:duration>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>Why we remember the peak and the end</title>
     <link>https://theknowledgecabinet.github.io/daily-ideas/psychology/2026-12-09-why-we-remember-the-peak-and-the-end/</link>

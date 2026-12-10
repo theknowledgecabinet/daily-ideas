@@ -50,6 +50,9 @@ image:
 prev:
   url: /creativity-learning/2026-12-08-how-to-master-new-skills-with-deliberate-practice/
   title: How to master new skills with 'deliberate practice'
+next:
+  url: /science/2026-12-10-particle-physicists-detect-magic-at-the-large-hadron/
+  title: Particle Physicists Detect 'Magic' at the Large Hadron Collider
 ---
 {% raw %}
 In Thinking, Fast and Slow, Daniel Kahneman separates two selves. The experiencing self lives each moment as it happens. The remembering self edits what followed, and it is the remembering self that decides what you conclude about an experience. One of the book's best-known findings is the peak-end rule: the remembered version of an emotional episode is built from two moments, the most intense one (the peak, good or bad) and the ending. Everything else, especially how long the experience lasted, is almost ignored. Fredrickson and Kahneman called this neglect of duration, and it showed up cleanly in their own 1993 experiments.
