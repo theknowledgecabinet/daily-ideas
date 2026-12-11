@@ -51,6 +51,9 @@ image:
 prev:
   url: /psychology/2026-12-09-why-we-remember-the-peak-and-the-end/
   title: Why we remember the peak and the end
+next:
+  url: /philosophy/2026-12-11-one-must-imagine-sisyphus-happy/
+  title: One must imagine Sisyphus happy
 ---
 {% raw %}
 Ninety million times a year, the Large Hadron Collider fires protons together. In the wreckage, the heaviest known elementary particles are born: the top quark and its antiparticle. They live for a fraction of a trillionth of a second. For that fleeting instant they are quantum mechanically entangled. Measure one spin and you know the other.

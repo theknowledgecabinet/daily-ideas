@@ -6,7 +6,7 @@
   <atom:link href="https://theknowledgecabinet.github.io/daily-ideas/feed.xml" rel="self" type="application/rss+xml"/>
   <description>One good idea a day, to read or to listen to.</description>
   <language>en-gb</language>
-  <lastBuildDate>Thu, 10 Dec 2026 08:17:23 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 08:13:38 +0000</lastBuildDate>
   <image><url>https://theknowledgecabinet.github.io/daily-ideas/assets/podcast-cover.jpg</url><title>Daily Idea</title><link>https://theknowledgecabinet.github.io/daily-ideas/</link></image>
   <itunes:image href="https://theknowledgecabinet.github.io/daily-ideas/assets/podcast-cover.jpg"/>
   <itunes:author>Daily Idea</itunes:author>
@@ -14,6 +14,17 @@
   <itunes:category text="Education"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <title>One must imagine Sisyphus happy</title>
+    <link>https://theknowledgecabinet.github.io/daily-ideas/philosophy/2026-12-11-one-must-imagine-sisyphus-happy/</link>
+    <guid isPermaLink="false">daily-idea-52</guid>
+    <pubDate>Fri, 11 Dec 2026 08:13:38 +0000</pubDate>
+    <description>&lt;p&gt;When ordinary life feels pointless because it never adds up to anything, Sisyphus is the figure who pushes on anyway, and in doing so makes the push his own.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Futility and full engagement are not opposites. Knowing the rock will roll back does not make the push meaningless.&lt;/li&gt;&lt;li&gt;Camus&amp;#x27;s target is escape, not effort: hope in some other life, some future that will redeem the present.&lt;/li&gt;&lt;li&gt;The image is a test. Which parts of your own life are you rolling up the hill on someone else&amp;#x27;s promise of a payoff?&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Try this today: Think of a task you keep putting off because the outcome is uncertain. Do the smallest piece of it today, ten minutes, and notice whether the doing itself was enough.&lt;/p&gt;&lt;p&gt;Original: &lt;a href=&quot;https://plato.stanford.edu/entries/camus/&quot;&gt;Stanford Encyclopedia of Philosophy&lt;/a&gt; · &lt;a href=&quot;https://theknowledgecabinet.github.io/daily-ideas/philosophy/2026-12-11-one-must-imagine-sisyphus-happy/&quot;&gt;Read it on the site&lt;/a&gt;&lt;/p&gt;</description>
+    <enclosure url="https://theknowledgecabinet.github.io/daily-ideas/assets/ideas/2026-12-11-one-must-imagine-sisyphus-happy/audio.mp3" length="878348" type="audio/mpeg"/>
+    <itunes:duration>146</itunes:duration>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>Particle Physicists Detect &#x27;Magic&#x27; at the Large Hadron Collider</title>
     <link>https://theknowledgecabinet.github.io/daily-ideas/science/2026-12-10-particle-physicists-detect-magic-at-the-large-hadron/</link>
