@@ -6,7 +6,7 @@
   <atom:link href="https://theknowledgecabinet.github.io/daily-ideas/feed.xml" rel="self" type="application/rss+xml"/>
   <description>One good idea a day, to read or to listen to.</description>
   <language>en-gb</language>
-  <lastBuildDate>Fri, 11 Dec 2026 08:13:38 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 12 Dec 2026 08:13:46 +0000</lastBuildDate>
   <image><url>https://theknowledgecabinet.github.io/daily-ideas/assets/podcast-cover.jpg</url><title>Daily Idea</title><link>https://theknowledgecabinet.github.io/daily-ideas/</link></image>
   <itunes:image href="https://theknowledgecabinet.github.io/daily-ideas/assets/podcast-cover.jpg"/>
   <itunes:author>Daily Idea</itunes:author>
@@ -14,6 +14,17 @@
   <itunes:category text="Education"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <title>To Understand AI, Watch How It Evolves</title>
+    <link>https://theknowledgecabinet.github.io/daily-ideas/technology-ai/2026-12-12-to-understand-ai-watch-how-it-evolves/</link>
+    <guid isPermaLink="false">daily-idea-53</guid>
+    <pubDate>Sat, 12 Dec 2026 08:13:46 +0000</pubDate>
+    <description>&lt;p&gt;The same reflex reaches outside AI: the history of how something got here often explains its present shape better than any snapshot of that shape does.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The process that made something is often the key to what it is; a snapshot of the finished thing can mislead.&lt;/li&gt;&lt;li&gt;What looks essential in a trained system may be vestigial: in one case, blocking the &amp;#x27;cat neurons&amp;#x27; during training made the model better, not worse.&lt;/li&gt;&lt;li&gt;To test whether a feature is truly causal, perturb it and see if behaviour changes, or compare many independently produced examples.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Try this today: Next time you explain why a habit, a workplace, or a piece of software behaves the way it does, spend ten minutes asking how it got there before describing its current shape. The origin usually explains more than the snapshot.&lt;/p&gt;&lt;p&gt;Original: &lt;a href=&quot;https://www.quantamagazine.org/to-understand-ai-watch-how-it-evolves-20250924/&quot;&gt;Quanta Magazine&lt;/a&gt; · &lt;a href=&quot;https://theknowledgecabinet.github.io/daily-ideas/technology-ai/2026-12-12-to-understand-ai-watch-how-it-evolves/&quot;&gt;Read it on the site&lt;/a&gt;&lt;/p&gt;</description>
+    <enclosure url="https://theknowledgecabinet.github.io/daily-ideas/assets/ideas/2026-12-12-to-understand-ai-watch-how-it-evolves/audio.mp3" length="1140428" type="audio/mpeg"/>
+    <itunes:duration>190</itunes:duration>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>One must imagine Sisyphus happy</title>
     <link>https://theknowledgecabinet.github.io/daily-ideas/philosophy/2026-12-11-one-must-imagine-sisyphus-happy/</link>

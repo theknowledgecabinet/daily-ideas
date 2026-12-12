@@ -52,6 +52,9 @@ image:
 prev:
   url: /science/2026-12-10-particle-physicists-detect-magic-at-the-large-hadron/
   title: Particle Physicists Detect 'Magic' at the Large Hadron Collider
+next:
+  url: /technology-ai/2026-12-12-to-understand-ai-watch-how-it-evolves/
+  title: To Understand AI, Watch How It Evolves
 ---
 {% raw %}
 In Greek myth, Sisyphus was condemned to roll a boulder up a hill only to watch it roll back down to the foot, over and over, for eternity. In 1942, Albert Camus made him the figure for the whole human condition. The book opens with a blunt claim: "There is only one really serious philosophical problem, and that is suicide", because deciding whether life is worth living is, for Camus, the fundamental question in philosophy. He believes that question is forced on us by the absurd, the gap between our endless demand for meaning and a universe that offers none. We want answers, order, permanence. The world stays silent. He calls it the gap between the human mind's "wild longing for clarity" and the "unreasonable silence of the world".
